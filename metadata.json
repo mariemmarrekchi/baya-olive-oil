@@ -1,0 +1,8 @@
+{
+  "name": "BAYA Olive Oil - Premium Mediterranean Excellence",
+  "description": "A luxury, high-end website for BAYA Olive Oil, featuring international export-oriented design, immersive storytelling, and premium product showcases.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
